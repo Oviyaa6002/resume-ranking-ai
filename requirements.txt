@@ -5,3 +5,7 @@ python-docx
 pdfminer.six
 matplotlib
 gunicorn
+flask
+scikit-learn
+pdfminer.six
+python-docx
