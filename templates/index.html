@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Ranking System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>📄 AI Resume Ranking System</h1>
+
+    <form action="/rank" method="post" enctype="multipart/form-data">
+        <label><strong>Job Description:</strong></label>
+        <textarea name="job_description" required></textarea>
+
+        <label><strong>Upload Resumes:</strong></label><br>
+        <input type="file" name="resumes" multiple required>
+
+        <br>
+        <button type="submit">🔍 Rank Resumes</button>
+    </form>
+</div>
+
+</body>
+</html>

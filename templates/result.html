@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ranking Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>🔥 Ranked Resumes</h2>
+
+    <table>
+        <tr>
+            <th>Rank</th>
+            <th>Resume Name</th>
+            <th>Match Score</th>
+        </tr>
+
+        {% for name, score in ranked %}
+        <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ name }}</td>
+            <td>{{ "%.2f"|format(score * 100) }}%</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br>
+    <a href="/">⬅ Go Back</a>
+</div>
+
+</body>
+</html>
