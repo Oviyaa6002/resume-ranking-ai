@@ -1,22 +1,48 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Resume Ranking AI</title>
+    <title>AI Resume Ranking System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-    <h2>AI Resume Ranking System</h2>
 
-    <form method="POST">
-        <textarea name="job_description" rows="6" cols="60" placeholder="Enter Job Description"></textarea>
-        <br><br>
+<body class="bg-light">
 
-        <textarea name="resumes" rows="4" cols="60" placeholder="Resume 1"></textarea><br><br>
-        <textarea name="resumes" rows="4" cols="60" placeholder="Resume 2"></textarea><br><br>
-        <textarea name="resumes" rows="4" cols="60" placeholder="Resume 3"></textarea><br><br>
+<div class="container py-5">
+    <div class="card shadow-lg p-4">
+        <h2 class="text-center mb-4">AI Resume Ranking System</h2>
 
-        <button type="submit">Rank Resumes</button>
-    <label>Upload Resume PDFs:</label>
-<input type="file" name="pdf_resumes" multiple>
- </form>
+        <form method="POST">
+
+            <div class="mb-4">
+                <label class="form-label fw-bold">Job Description</label>
+                <textarea class="form-control" name="job_description" rows="4" required></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Resume 1</label>
+                <textarea class="form-control" name="resumes" rows="3"></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Resume 2</label>
+                <textarea class="form-control" name="resumes" rows="3"></textarea>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label fw-bold">Resume 3</label>
+                <textarea class="form-control" name="resumes" rows="3"></textarea>
+            </div>
+
+            <button class="btn btn-primary w-100 btn-lg">
+                Rank Resumes
+            </button>
+
+        </form>
+    </div>
+</div>
+
 </body>
 </html>
