@@ -3,4 +3,4 @@ scikit-learn
 nltk
 pdfminer.six
 python-docx
-
+PyPDF2
