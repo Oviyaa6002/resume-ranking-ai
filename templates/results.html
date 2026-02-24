@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+</head>
+<body>
+    <h2>Ranking Results</h2>
+
+    {% for resume, score in results %}
+        <p>Resume {{ resume }} - Score: {{ score }}</p>
+    {% endfor %}
+
+    <a href="/">Go Back</a>
+</body>
+</html>
