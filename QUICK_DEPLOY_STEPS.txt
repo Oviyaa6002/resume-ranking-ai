@@ -1,0 +1,179 @@
+================================================================================
+              QUICK DEPLOYMENT CHECKLIST - 10 MINUTES TO LIVE!
+================================================================================
+
+STEP 1: PREPARE YOUR PROJECT (2 minutes)
+================================================================================
+
+In your resume-ranking-ai folder, make sure you have:
+
+✓ app_complete.py
+✓ requirements.txt (with Flask, python-docx, gunicorn)
+✓ Procfile (with: web: gunicorn app_complete:app)
+✓ .gitignore
+✓ README.md
+
+Delete/ignore:
+✗ venv/ folder
+✗ uploads/ folder
+✗ __pycache__/ folder
+
+
+STEP 2: SETUP GIT LOCALLY (1 minute)
+================================================================================
+
+Open Command Prompt (Windows) or Terminal (Mac):
+
+cd C:\Users\oviya\Downloads\resume-ranking-ai
+
+git config --global user.name "Oviyaa6002"
+git config --global user.email "your.email@gmail.com"
+
+git init
+git add .
+git commit -m "Initial commit - Resume Ranking System"
+
+
+STEP 3: CREATE GITHUB REPO (2 minutes)
+================================================================================
+
+1. Go to https://github.com
+2. Sign in (or create account)
+3. Click "+" → "New repository"
+4. Repository name: resume-ranking-ai
+5. Public: YES
+6. Click "Create repository"
+7. Copy the commands GitHub shows you
+
+
+STEP 4: PUSH TO GITHUB (2 minutes)
+================================================================================
+
+In Command Prompt, run:
+
+git remote add origin https://github.com/YOUR_USERNAME/resume-ranking-ai.git
+git branch -M main
+git push -u origin main
+
+When asked for password:
+- Username: your GitHub username
+- Password: your GitHub password (or Personal Access Token)
+
+Wait for upload to complete...
+
+✓ Go to https://github.com/YOUR_USERNAME/resume-ranking-ai
+✓ You should see all your files uploaded!
+
+
+STEP 5: DEPLOY TO RAILWAY (3 minutes)
+================================================================================
+
+1. Go to https://railway.app
+2. Click "Start" or "New Project"
+3. Click "Deploy from GitHub repo"
+4. Login with GitHub
+5. Select "resume-ranking-ai" repo
+6. Railway auto-detects Flask
+7. Click "Deploy"
+8. Wait 2-3 minutes...
+9. Go to "Settings" → Find "Public URL"
+10. Open the URL in browser!
+
+That's it! You're live! 🎉
+
+
+ALTERNATIVE: USE RENDER.COM (If Railway doesn't work)
+================================================================================
+
+1. Go to https://render.com
+2. Click "New" → "Web Service"
+3. Connect GitHub
+4. Select "resume-ranking-ai"
+5. Set build command: pip install -r requirements.txt
+6. Set start command: gunicorn app_complete:app
+7. Click "Create Web Service"
+8. Wait 3-5 minutes
+9. Get your URL from the dashboard
+
+
+VERIFY YOUR LIVE APP WORKS
+================================================================================
+
+1. Open your public URL in browser
+2. Paste job description
+3. Upload a resume (PDF or DOCX)
+4. Click "Analyze & Rank Resumes"
+5. See results with suggestions!
+
+
+SHARE YOUR PROJECT
+================================================================================
+
+Send this to friends/colleagues:
+
+"Check out my Resume Ranking System!
+Try it live: [YOUR_PUBLIC_URL]
+
+Features:
+- ATS-Based Ranking
+- Skill Gap Analysis
+- Resume Improvement Suggestions
+
+Source: https://github.com/Oviyaa6002/resume-ranking-ai"
+
+
+MAKE UPDATES
+================================================================================
+
+Want to update your code?
+
+1. Edit app_complete.py locally
+2. Run: git add .
+3. Run: git commit -m "Description of change"
+4. Run: git push origin main
+5. Railway/Render auto-redeployed in 2-3 minutes!
+
+
+USEFUL LINKS
+================================================================================
+
+GitHub: https://github.com/Oviyaa6002/resume-ranking-ai
+Railway: https://railway.app
+Render: https://render.com
+Git Docs: https://git-scm.com/doc
+GitHub Docs: https://docs.github.com
+
+
+TROUBLESHOOTING
+================================================================================
+
+"Git command not found"
+→ Install Git from https://git-scm.com
+
+"Push failed - permission denied"  
+→ Use GitHub Personal Access Token instead of password
+→ Or use GitHub Desktop app (easier!)
+
+"Deployment failed"
+→ Check Procfile exists and is correct
+→ Check requirements.txt has no errors
+→ Check app_complete.py is the correct filename
+
+"Live app shows error"
+→ Check deployment logs on Railway/Render
+→ Look for Python syntax errors
+→ Verify requirements.txt has all dependencies
+
+
+DONE! ✅
+================================================================================
+
+You now have:
+✓ Code on GitHub
+✓ Live public app
+✓ No need to run locally
+✓ Professional portfolio project
+✓ Easy to share
+
+Total time: 10 minutes! 🚀
+

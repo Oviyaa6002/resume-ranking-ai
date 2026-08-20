@@ -1,6 +1,4 @@
-flask
-scikit-learn
-nltk
-pdfminer.six
-python-docx
-PyPDF2
+Flask==3.0.3
+python-docx==1.1.2
+Werkzeug==3.0.0
+gunicorn==22.0.0
